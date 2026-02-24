@@ -1,0 +1,26 @@
+{
+    "name": "credpal-qa-assessment",
+    "version": "1.0.0",
+    "description": "CredPal QA Automation Suite - Test Automation, Performance & Security Testing",
+    "main": "index.js",
+    "scripts": {
+        "test": "cypress run --headless",
+        "test:open": "cypress open",
+        "test:transfer": "cypress run --spec 'cypress/e2e/transfer-happy-path.cy.js'",
+        "test:transfer:headed": "cypress run --headed --spec 'cypress/e2e/transfer-happy-path.cy.js'",
+        "test:all": "cypress run",
+        "test:debug": "cypress run --headed --browser chrome"
+    },
+    "keywords": [
+        "qa",
+        "automation",
+        "cypress",
+        "testing"
+    ],
+    "author": "QA Team",
+    "license": "MIT",
+    "devDependencies": {
+        "cypress": "^13.6.0",
+        "cypress-data-driven": "^1.0.0"
+    }
+}
