@@ -1,0 +1,19 @@
+{
+    "user1": {
+        "email": "john.smith@testmail.com",
+        "password": "TestPass@123",
+        "accountNumber": "ACC001",
+        "initialBalance": 5000,
+        "name": "John Smith"
+    },
+    "user2": {
+        "email": "jane.doe@testmail.com",
+        "password": "SecurePass@456",
+        "accountNumber": "ACC002",
+        "initialBalance": 3500,
+        "name": "Jane Doe"
+    },
+    "transferAmount": 100,
+    "recipientName": "Jane Doe",
+    "recipientAccount": "ACC002"
+}
