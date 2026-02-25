@@ -8,6 +8,11 @@
         "test:open": "cypress open",
         "test:transfer": "cypress run --spec 'cypress/e2e/transfer-happy-path.cy.js'",
         "test:transfer:headed": "cypress run --headed --spec 'cypress/e2e/transfer-happy-path.cy.js'",
+        "test:smoke": "cypress run --spec 'cypress/e2e/build-smoke-tests.cy.js'",
+        "test:smoke:headed": "cypress run --headed --spec 'cypress/e2e/build-smoke-tests.cy.js'",
+        "test:negative": "cypress run --spec 'cypress/e2e/negative-edge-cases.cy.js'",
+        "test:integration": "cypress run --spec 'cypress/e2e/advanced-scenarios.cy.js'",
+        "test:build": "cypress run --spec 'cypress/e2e/build-smoke-tests.cy.js' && cypress run --spec 'cypress/e2e/negative-edge-cases.cy.js' && cypress run --spec 'cypress/e2e/advanced-scenarios.cy.js'",
         "test:all": "cypress run",
         "test:debug": "cypress run --headed --browser chrome"
     },
